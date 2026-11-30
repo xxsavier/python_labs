@@ -15,22 +15,21 @@
 | **ЛР7** | Поиск, сортировка и измерение времени | `random`, `timeit`, `pandas`, `matplotlib.pyplot` | [`src/lab07`](src/lab07) | 🟩 |
 | **ЛР8** | Модель данных без классов: запись Student как словарь, валидация и сериализация | (де)сериализация, `datetime`, валидация, `record` | [`src/lab08`](src/lab08) | 🟩 |
 | **ЛР9** | «База данных» на CSV: CRUD-функции над students.csv и CLI | `argparse`, `pathlib`, `csv` | [`src/lab09`](src/lab09) | 🟩 |
-| **ЛР10** | Структуры данных: Stack, Queue, Linked List и бенчмарки | Будет заполнено | [`src/lab10`](src/lab10) | 🟨 |
+| **ЛР10** | Структуры данных: Stack, Queue, Linked List и бенчмарки | `collections.deque`, `stack`, `Node`, `class` | [`src/lab10`](src/lab10) | 🟩 |
 
 **## Обозначения статусов**
 
 - 🟩 **Ready** — лабораторная работа выполнена.
-- 🟨 **Work** — лабораторная работа находится в процессе выполнения.
  
 ## Структура репозитория
  
 ```text
 python_labs/
 ├─ README.md
-├─ requirements.txt        # openpyxl (ЛР5)
+├─ requirements.txt        
 ├─ src/
-│  ├─ lib/text.py          # переиспользуемые модули
-│  ├─ lab01 … lab09/       # решения по лабораторным
+│  ├─ lib/                 # переиспользуемые модули
+│  ├─ lab01 … lab10/       # решения по лабораторным
 ├─ data/                   # входные файлы и результаты
 └─ images/                 # скриншоты
 ```

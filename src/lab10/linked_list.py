@@ -55,3 +55,49 @@ def ll_insert(head, idx: int, value) -> Node:
         raise IndexError("Индекс вне диапазона")
     head_ll.next = Node(value, head_ll.next)
     return head
+
+def ll_remove(head, idx: int) -> Node | None:
+    '''Удаляет элемент из связанного списка по индексу.'''
+    if idx == 0:
+        return head.next if head is not None else None
+    head_ll = head
+    for _ in range(idx - 1):
+        if head_ll is None:
+            raise IndexError("Индекс вне диапазона")
+        head_ll = head_ll.next
+    if head_ll is None or head_ll.next is None:
+        raise IndexError("Индекс вне диапазона")
+    head_ll.next = head_ll.next.next
+    return head
+
+def ll_reverse(head) -> Node | None:
+    '''Разворачивает связанный список.'''
+    prev = None
+    current = head
+    while current is not None:
+        next_node = current.next
+        current.next = prev
+        prev = current
+        current = next_node
+    return prev
+
+def ll_repr(head) -> str:
+    '''Возвращает строковое представление связанного списка.'''
+    values = []
+    head_ll = head
+    while head_ll is not None:
+        values.append(str(head_ll.value))
+        head_ll = head_ll.next
+    return " -> ".join(values)
+
+
+if __name__ == "__main__":
+    print(f"ll_from_list([1, 2, 3]) = {ll_repr(ll_from_list([1, 2, 3]))}")
+    print(f'll_to_list(ll_from_list([1, 2, 3])) = {ll_to_list(ll_from_list([1, 2, 3]))}')
+    print(f'll_length(ll_from_list([1, 2, 3])) = {ll_length(ll_from_list([1, 2, 3]))}')
+    print(f'll_prepend(ll_from_list([1, 2, 3]), 0) = {ll_repr(ll_prepend(ll_from_list([1, 2, 3]), 0))}')
+    print(f'll_append(ll_from_list([1, 2, 3]), 4) = {ll_repr(ll_append(ll_from_list([1, 2, 3]), 4))}')
+    print(f'll_insert(ll_from_list([1, 2, 3]), 1, 1.5) = {ll_repr(ll_insert(ll_from_list([1, 2, 3]), 1, 1.5))}')
+    print(f'll_remove(ll_from_list([1, 2, 3]), 1) = {ll_repr(ll_remove(ll_from_list([1, 2, 3]), 1))}')
+    print(f'll_reverse(ll_from_list([1, 2, 3])) = {ll_repr(ll_reverse(ll_from_list([1, 2, 3])))}') 
+    print(f'll_repr(ll_from_list([1, 2, 3])) = {ll_repr(ll_from_list([1, 2, 3]))}')
