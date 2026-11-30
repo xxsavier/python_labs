@@ -328,7 +328,7 @@ if __name__ == "__main__":
 Файл: [`src/lab10/bench.py`](./bench.py)
 
 <details>
-<summary>Код src/lab10/structures.py</summary>
+<summary>Код src/lab10/bench.py</summary>
 
 ``` python
 
