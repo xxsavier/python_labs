@@ -17,7 +17,7 @@
 | **ЛР9** | «База данных» на CSV: CRUD-функции над students.csv и CLI | `argparse`, `pathlib`, `csv` | [`src/lab09`](src/lab09) | 🟩 |
 | **ЛР10** | Структуры данных: Stack, Queue, Linked List и бенчмарки | `collections.deque`, `stack`, `Node`, `class` | [`src/lab10`](src/lab10) | 🟩 |
 
-**## Обозначения статусов**
+## **Обозначения статусов**
 
 - 🟩 **Ready** — лабораторная работа выполнена.
  
